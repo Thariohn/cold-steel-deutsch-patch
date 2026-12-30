@@ -36,7 +36,8 @@ Installieren, Entfernen, Bilder und Prüfsummen stehen im jeweiligen Steam-Guide
 
 ## Gut zu wissen
 
-- **Die Übersetzung und der Code wurden mit KI erstellt.** Danach wurde die Übersetzung einmal komplett mit KI gegen das englische Original gelesen und korrigiert. Komplett durchgespielt ist sie noch nicht, deshalb sind die Patches eine Beta.
+- **Ein Fan-Projekt von Throndor, umgesetzt mit KI.** Von mir kommen die Idee, die Regeln für die Übersetzung, die Entscheidung, was englisch bleibt, und die Tests im Spiel unter Windows und auf dem Steam Deck. Den Text und den Code hat eine KI nach diesen Vorgaben geschrieben.
+- Die Übersetzung wurde danach einmal komplett mit KI gegen das englische Original gelesen und korrigiert. Komplett durchgespielt ist sie noch nicht, deshalb sind die Patches eine Beta. Wenn dir ein Fehler auffällt, schreib ihn bitte in die Kommentare im Steam-Guide.
 - Namen, Orte, Gegenstände und Quest-Titel bleiben absichtlich englisch.
 - Die EXE ist nicht signiert. Windows kann deshalb beim Start warnen, und einzelne Virenscanner können sie vorsorglich melden.
 
@@ -76,7 +77,7 @@ Rohdaten im Deflate-Format. Entpackt beginnen sie mit `DEP2` und der Zahl der Da
 
 This is a free, unofficial German fan translation for the Steam versions of "The Legend of Heroes: Trails of Cold Steel". It runs on Windows, Steam Deck and Linux. The installer and the guides are in German.
 
-- **The translation and the code were made with AI.** The translation was then checked once against the English original, also with AI. It has not been played through completely, so the patches are a beta.
+- **A fan project by Throndor, made with the help of AI.** The idea, the translation rules, the decision what stays in English and the in-game testing on Windows and Steam Deck are mine. The text and the code were written by AI following these rules. The translation was then checked once against the English original, also with AI. It has not been played through completely, so the patches are a beta.
 - You need your own copy of the game. The patch contains no complete game files. It checks your original files with SHA-256, creates the German files on your PC and backs up every original file it changes.
 - It does not use the internet, does not need administrator rights and can be removed completely.
 - `Patcher.cs` is the complete source code of the Windows EXE. To build it, copy `daten/daten.bin` from the Linux archive of the same version next to `Patcher.cs` and run `build.cmd`. It uses the C# compiler that is part of Windows. With the same compiler version, the result differs from the released EXE in no more than 20 bytes (build time and module ID).
