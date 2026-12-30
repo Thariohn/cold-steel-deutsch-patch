@@ -16,6 +16,24 @@ Lade beim Download die Datei mit "Windows" oder "Linux-Steam-Deck" im Namen heru
 
 Installieren, Entfernen, Bilder und Prüfsummen stehen im jeweiligen Steam-Guide.
 
+## Bilder
+
+<details open>
+<summary><b>Trails of Cold Steel</b></summary>
+
+<table>
+<tr>
+<td width="50%"><img src="Teil-1/bilder/titelmenue.jpg" alt="Trails of Cold Steel: Titelmenü"><br>Titelmenü</td>
+<td width="50%"><img src="Teil-1/bilder/dialog.jpg" alt="Trails of Cold Steel: Dialog"><br>Dialog</td>
+</tr>
+<tr>
+<td width="50%"><img src="Teil-1/bilder/menue.jpg" alt="Trails of Cold Steel: Menü"><br>Menü</td>
+<td width="50%"><img src="Teil-1/bilder/notizbuch.jpg" alt="Trails of Cold Steel: Quests im Notizbuch"><br>Quests im Notizbuch</td>
+</tr>
+</table>
+
+</details>
+
 ## Gut zu wissen
 
 - **Die Übersetzung und der Code wurden mit KI erstellt.** Danach wurde die Übersetzung einmal komplett mit KI gegen das englische Original gelesen und korrigiert. Komplett durchgespielt ist sie noch nicht, deshalb sind die Patches eine Beta.
