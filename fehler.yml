@@ -1,0 +1,70 @@
+name: Fehler in der Übersetzung oder im Patch
+description: Übersetzungsfehler, abgeschnittener Text oder ein Problem beim Einbau (Report a mistake)
+title: "[Fehler] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke, dass du einen Fehler meldest! Fülle aus, was du weißt. Nur die Felder mit Stern sind Pflicht.
+        *You can also write in English.*
+  - type: dropdown
+    id: teil
+    attributes:
+      label: Welcher Teil?
+      options:
+        - Trails of Cold Steel
+        - Trails of Cold Steel II
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: Was für ein Fehler?
+      options:
+        - Falsche oder unverständliche Übersetzung
+        - Rechtschreibung oder Grammatik
+        - Text ist abgeschnitten oder passt nicht ins Feld
+        - Text ist noch englisch
+        - Problem beim Einbauen, Starten oder Entfernen
+        - Etwas anderes
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Der fehlerhafte Satz oder die Fehlermeldung
+      description: Möglichst genau abschreiben, dann lässt sich die Stelle schnell finden.
+    validations:
+      required: true
+  - type: input
+    id: stelle
+    attributes:
+      label: Wo im Spiel?
+      description: Kapitel, Ort und wer gerade spricht. Bitte ohne Spoiler im Titel.
+      placeholder: "z. B. Kapitel 2, Bareahard, Gespräch mit Jusis"
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: Dein Vorschlag
+      description: Wenn du weißt, wie es besser heißen sollte.
+  - type: textarea
+    id: bild
+    attributes:
+      label: Bild
+      description: Einen Screenshot kannst du einfach in dieses Feld ziehen.
+  - type: input
+    id: version
+    attributes:
+      label: Version des Patches
+      description: Steht im Dateinamen des Downloads.
+      placeholder: "z. B. 1.10"
+  - type: dropdown
+    id: plattform
+    attributes:
+      label: Worauf spielst du?
+      options:
+        - Windows mit Steam
+        - Windows mit GOG
+        - Steam Deck
+        - Linux

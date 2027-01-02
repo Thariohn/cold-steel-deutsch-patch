@@ -57,9 +57,19 @@ Installieren, Entfernen, Bilder und Prüfsummen stehen im jeweiligen Steam-Guide
 
 - **Ein Fan-Projekt von Throndor, umgesetzt mit KI.** Von mir kommen die Idee, die Regeln für die Übersetzung, die Entscheidung, was englisch bleibt, und die Tests im Spiel unter Windows und auf dem Steam Deck. Den Text und den Code hat eine KI nach diesen Vorgaben geschrieben.
 - Die Übersetzung wurde danach einmal komplett mit KI gegen das englische Original gelesen und korrigiert. Komplett durchgespielt ist sie noch nicht, deshalb sind die Patches eine Beta.
-- **Fehler gefunden?** Melde ihn hier auf GitHub unter [Issues](../../issues) oder in den Kommentaren im Steam-Guide. Am besten mit Teil, Version und der Stelle im Spiel, gern auch mit Bild.
+- **Fehler gefunden?** [Hier kannst du ihn melden](../../issues/new/choose), ein kleines Formular fragt alles Wichtige ab. Dafür brauchst du ein GitHub-Konto. Ohne Konto geht es auch in den Kommentaren im Steam-Guide.
 - Namen, Orte, Gegenstände und Quest-Titel bleiben absichtlich englisch.
-- Die EXE ist nicht signiert. Windows kann deshalb beim Start warnen, und einzelne Virenscanner können sie vorsorglich melden.
+- Die EXE ist nicht signiert. Windows kann deshalb beim Start warnen, und einzelne Virenscanner können sie vorsorglich melden. Was du dann tun kannst, steht unter [Windows warnt beim Start](#windows-warnt-beim-start).
+
+## Windows warnt beim Start
+
+Beim ersten Start kann ein blaues Fenster mit "Der Computer wurde durch Windows geschützt" erscheinen. Das liegt daran, dass die EXE nicht signiert und wenig verbreitet ist. Es heißt nicht, dass ein Virus gefunden wurde.
+
+1. Prüfe, ob du den Patch von dieser Seite oder über den Steam-Guide geladen hast. Mit der Prüfsumme (SHA-256) beim Download kannst du nachsehen, ob die Datei unverändert ist.
+2. Klicke in dem Fenster auf "Weitere Informationen".
+3. Klicke auf "Trotzdem ausführen".
+
+Wenn du dir unsicher bist, starte die EXE nicht. Der komplette Quellcode liegt hier, du kannst sie auch [selbst bauen](#die-exe-selbst-bauen).
 
 ## So arbeitet der Patch
 
@@ -98,7 +108,8 @@ Rohdaten im Deflate-Format. Entpackt beginnen sie mit `DEP2` und der Zahl der Da
 This is a free, unofficial German fan translation for the PC versions of "The Legend of Heroes: Trails of Cold Steel". It runs on Windows, Steam Deck and Linux. Part 1 works with the Steam and the GOG version (both 1.6). The other parts have only been tested with Steam, but should work with GOG too. The installer and the guides are in German.
 
 - **A fan project by Throndor, made with the help of AI.** The idea, the translation rules, the decision what stays in English and the in-game testing on Windows and Steam Deck are mine. The text and the code were written by AI following these rules. The translation was then checked once against the English original, also with AI. It has not been played through completely, so the patches are a beta.
-- Found a mistake? Please report it under [Issues](../../issues) or in the comments of the Steam guide.
+- Found a mistake? Please [report it here](../../issues/new/choose) or in the comments of the Steam guide.
+- The EXE is not signed, so Windows may show a warning ("Windows protected your PC"). If you downloaded the patch from this page and the SHA-256 checksum matches, click "More info" and then "Run anyway".
 - You need your own copy of the game. The patch contains no complete game files. It checks your original files with SHA-256, creates the German files on your PC and backs up every original file it changes.
 - It does not use the internet, does not need administrator rights and can be removed completely.
 - `Patcher.cs` is the complete source code of the Windows EXE. To build it, copy `daten/daten.bin` from the Linux archive of the same version next to `Patcher.cs` and run `build.cmd`. It uses the C# compiler that is part of Windows. With the same compiler version, the result differs from the released EXE in no more than 20 bytes (build time and module ID).
