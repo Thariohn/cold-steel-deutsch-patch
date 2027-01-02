@@ -9,6 +9,7 @@ Kostenloser Fan-Patch, der die PC-Versionen von "The Legend of Heroes: Trails of
 | Spiel | Version | Download | Anleitung | Quellcode |
 |---|---|---|---|---|
 | Trails of Cold Steel | 1.10 (Beta) | [Download](../../releases/tag/teil1-v1.10) | [Steam-Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863271059) | [Teil-1](Teil-1) |
+| Trails of Cold Steel II | 1.6 (Beta) | [Download](../../releases/tag/teil2-v1.6) | [Steam-Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3865371521) | [Teil-2](Teil-2) |
 
 Die weiteren Teile folgen.
 
@@ -21,6 +22,22 @@ Installieren, Entfernen, Bilder und Prüfsummen stehen im jeweiligen Steam-Guide
 ## Bilder
 
 <details open>
+<summary><b>Trails of Cold Steel II</b></summary>
+
+<table>
+<tr>
+<td width="50%"><img src="Teil-2/bilder/titelmenue.jpg" alt="Trails of Cold Steel II: Titelmenü"><br>Titelmenü</td>
+<td width="50%"><img src="Teil-2/bilder/dialog.jpg" alt="Trails of Cold Steel II: Dialog"><br>Dialog</td>
+</tr>
+<tr>
+<td width="50%"><img src="Teil-2/bilder/hilfeseite.jpg" alt="Trails of Cold Steel II: Hilfeseite"><br>Hilfeseite</td>
+<td width="50%"><img src="Teil-2/bilder/untertitel.jpg" alt="Trails of Cold Steel II: Untertitel in der Rückblende"><br>Untertitel in der Rückblende</td>
+</tr>
+</table>
+
+</details>
+
+<details>
 <summary><b>Trails of Cold Steel</b></summary>
 
 <table>
