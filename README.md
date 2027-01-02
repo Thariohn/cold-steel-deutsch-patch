@@ -1,41 +1,26 @@
 # Trails of Cold Steel – Inoffizieller Deutsch-Patch (German Translation)
 
-Kostenloser Fan-Patch, der die Steam-Versionen von "The Legend of Heroes: Trails of Cold Steel" ins Deutsche übersetzt: Dialoge, Menüs, Beschreibungen, Bücher und Hilfeseiten. Für Windows, Steam Deck und Linux.
+Kostenloser Fan-Patch, der die PC-Versionen von "The Legend of Heroes: Trails of Cold Steel" ins Deutsche übersetzt: Dialoge, Menüs, Beschreibungen, Bücher und Hilfeseiten. Für Windows, Steam Deck und Linux.
 
-*Unofficial German translation patch for the Steam versions of Trails of Cold Steel. [English summary below](#english).*
+*Unofficial German translation patch for the PC versions of Trails of Cold Steel. [English summary below](#english).*
 
 ## Download
 
 | Spiel | Version | Download | Anleitung | Quellcode |
 |---|---|---|---|---|
 | Trails of Cold Steel | 1.10 (Beta) | [Download](../../releases/tag/teil1-v1.10) | [Steam-Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3863271059) | [Teil-1](Teil-1) |
-| Trails of Cold Steel II | 1.6 (Beta) | [Download](../../releases/tag/teil2-v1.6) | [Steam-Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3865371521) | [Teil-2](Teil-2) |
 
 Die weiteren Teile folgen.
 
 Lade beim Download die Datei mit "Windows" oder "Linux-Steam-Deck" im Namen herunter. "Source code (zip)" und "Source code (tar.gz)" legt GitHub automatisch dazu, das ist nicht der Patch.
+
+**Steam oder GOG?** Teil 1 läuft mit der Steam- und der GOG-Version (jeweils 1.6). Alle anderen Teile sind nur mit Steam getestet, sollten mit GOG aber auch laufen. Passt eine Datei nicht, bricht der Patch ab und ändert nichts.
 
 Installieren, Entfernen, Bilder und Prüfsummen stehen im jeweiligen Steam-Guide.
 
 ## Bilder
 
 <details open>
-<summary><b>Trails of Cold Steel II</b></summary>
-
-<table>
-<tr>
-<td width="50%"><img src="Teil-2/bilder/titelmenue.jpg" alt="Trails of Cold Steel II: Titelmenü"><br>Titelmenü</td>
-<td width="50%"><img src="Teil-2/bilder/dialog.jpg" alt="Trails of Cold Steel II: Dialog"><br>Dialog</td>
-</tr>
-<tr>
-<td width="50%"><img src="Teil-2/bilder/hilfeseite.jpg" alt="Trails of Cold Steel II: Hilfeseite"><br>Hilfeseite</td>
-<td width="50%"><img src="Teil-2/bilder/untertitel.jpg" alt="Trails of Cold Steel II: Untertitel in der Rückblende"><br>Untertitel in der Rückblende</td>
-</tr>
-</table>
-
-</details>
-
-<details>
 <summary><b>Trails of Cold Steel</b></summary>
 
 <table>
@@ -61,7 +46,7 @@ Installieren, Entfernen, Bilder und Prüfsummen stehen im jeweiligen Steam-Guide
 
 ## So arbeitet der Patch
 
-1. Er findet den Spielordner über Steam, oder du wählst ihn selbst aus.
+1. Er sucht den Spielordner bei Steam und GOG, oder du wählst ihn selbst aus.
 2. Er prüft die SHA-256-Summe jeder Originaldatei. Passt eine nicht, bricht er ab und ändert nichts.
 3. Er erzeugt die deutschen Dateien auf deinem PC aus deinen eigenen Spieldateien und den mitgelieferten Änderungen.
 4. Von jeder Originaldatei, die er ändert, legt er vorher eine Kopie im Ordner "Deutsch-Patch-Sicherung" an.
@@ -93,7 +78,7 @@ Rohdaten im Deflate-Format. Entpackt beginnen sie mit `DEP2` und der Zahl der Da
 
 ## English
 
-This is a free, unofficial German fan translation for the Steam versions of "The Legend of Heroes: Trails of Cold Steel". It runs on Windows, Steam Deck and Linux. The installer and the guides are in German.
+This is a free, unofficial German fan translation for the PC versions of "The Legend of Heroes: Trails of Cold Steel". It runs on Windows, Steam Deck and Linux. Part 1 works with the Steam and the GOG version (both 1.6). The other parts have only been tested with Steam, but should work with GOG too. The installer and the guides are in German.
 
 - **A fan project by Throndor, made with the help of AI.** The idea, the translation rules, the decision what stays in English and the in-game testing on Windows and Steam Deck are mine. The text and the code were written by AI following these rules. The translation was then checked once against the English original, also with AI. It has not been played through completely, so the patches are a beta.
 - Found a mistake? Please report it under [Issues](../../issues) or in the comments of the Steam guide.
